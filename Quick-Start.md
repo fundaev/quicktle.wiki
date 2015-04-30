@@ -1,8 +1,6 @@
-# Quick start
-
 QuickTle provides three classes for operating with TLE data: ```Node```, ```Stream``` and ```DataSet```. All of them are available in the ```quicktle``` namespace.
 
-## 1 quicktle::Node
+## 1 [quicktle::Node](https://github.com/fundaev/quicktle/wiki/quicktle::Node)
 
 An object of ```quicktle::Node``` type stores the data about satellite position at some time moment. This data is provided by two lines (or three lines if the first one contains the satellite name) of TLE format. One can manipulate with this data with setters and getters of quicktle::Node class as it is presented bellow:
 
