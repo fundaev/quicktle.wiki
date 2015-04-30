@@ -1,5 +1,3 @@
-# quicktle::Node
-
 The object of quicktle::Node type contains the information, provided by two or three lines in TLE format. One can use the following methods to manipulate with this information.
 
 ## Primary data
